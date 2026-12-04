@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Cards</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5f8;
+            margin: 0;
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #24527d;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 230px;
+            height: 260px;
+            padding: 18px;
+            margin: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #24527d;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #277347;
+        }
+
+        button {
+            background: #24527d;
+            color: white;
+            padding: 9px 16px;
+            border: none;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Headphones</h2>
+            <p>Comfortable wireless headphones.</p>
+            <p class="price">₹999</p>
+            <button type="button">View Product</button>
+        </div>
+
+        <div class="card">
+            <h2>Smart Watch</h2>
+            <p>Smart watch with useful features.</p>
+            <p class="price">₹1499</p>
+            <button type="button">View Product</button>
+        </div>
+
+        <div class="card">
+            <h2>Keyboard</h2>
+            <p>Compact keyboard for daily use.</p>
+            <p class="price">₹799</p>
+            <button type="button">View Product</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

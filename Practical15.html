@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Portal</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f2f4f7; color: #333; }
+header { background: #183b60; color: white; padding: 2vw 5%; text-align: center; }
+header h1 { font-size: 2rem; margin: 0; }
+nav { background: #28577f; padding: 12px; text-align: center; }
+nav a { color: white; margin: 0 15px; text-decoration: none; }
+.container { width: 90%; max-width: 1100px; margin: 25px auto; }
+.news { display: flex; gap: 20px; }
+article { background: white; padding: 18px; flex: 1; border-radius: 7px; }
+article h2 { color: #24527d; font-size: 1.3rem; }
+.tag { color: #a34b27; font-weight: bold; }
+footer { background: #183b60; color: white; text-align: center; padding: 12px; }
+@media (max-width: 768px) {
+    .news { flex-wrap: wrap; }
+    article { flex: 1 1 45%; }
+    header h1 { font-size: 6vw; }
+}
+@media (max-width: 480px) {
+    .news { flex-direction: column; }
+    article { width: 100%; }
+    nav a { display: inline-block; margin: 6px; }
+    header h1 { font-size: 7vw; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Daily News Portal</h1>
+<p>Your source for the latest updates</p>
+</header>
+<nav>
+<a href="#national">National</a>
+<a href="#technology">Technology</a>
+<a href="#sports">Sports</a>
+</nav>
+<main class="container">
+<div class="news">
+<article id="national">
+<p class="tag">NATIONAL</p>
+<h2>Education and Innovation</h2>
+<p>New initiatives are encouraging learning and innovation among students.</p>
+</article>
+<article id="technology">
+<p class="tag">TECHNOLOGY</p>
+<h2>Growth of Artificial Intelligence</h2>
+<p>Artificial intelligence is creating new opportunities in different industries.</p>
+</article>
+<article id="sports">
+<p class="tag">SPORTS</p>
+<h2>Sports and Fitness</h2>
+<p>Young athletes continue to make their mark in national competitions.</p>
+</article>
+</div>
+</main>
+<footer>
+<p>&copy; 2026 Daily News Portal</p>
+</footer>
+</body>
+</html>

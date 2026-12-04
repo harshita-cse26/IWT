@@ -1,0 +1,60 @@
+
+EXPERIMENT 1
+
+TITLE:
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+AIM:
+To understand client-server architecture and observe HTTP requests and responses using browser Developer Tools.
+
+THEORY:
+
+1. Client-Server Architecture:
+Client-server architecture is a network model in which a client requests services or resources from a server. The server processes the request and sends the required response.
+
+2. Client:
+A client is a device or application that requests information from a server. A web browser such as Google Chrome acts as a client.
+
+3. Server:
+A server is a computer or software that stores website files, processes client requests and sends responses.
+
+4. HTTP (Hypertext Transfer Protocol):
+HTTP is an application-layer protocol used for communication between web browsers and web servers. It defines how requests and responses are exchanged.
+
+5. HTTP Request:
+An HTTP request is sent by the client to the server to access a resource. It contains:
+- Request Method (GET, POST, etc.)
+- URL
+- Headers
+- Request Body (if required)
+
+6. HTTP Response:
+An HTTP response is sent by the server to the client. It contains:
+- Status Code (200, 404, 500, etc.)
+- Response Headers
+- Response Body
+
+7. Browser Developer Tools:
+Developer Tools help developers inspect and debug websites. The Network tab displays HTTP requests and responses, including request methods, status codes, headers and loading times.
+
+PROCEDURE:
+
+1. Open Google Chrome.
+2. Visit any website.
+3. Press F12 or right-click and select Inspect.
+4. Open the Network tab.
+5. Refresh the webpage.
+6. Select any network request.
+7. Observe its request URL, method, status code, request headers and response headers.
+
+OBSERVATION:
+
+- GET: Used to retrieve resources from a server.
+- POST: Used to submit data to a server.
+- 200 OK: Request was successful.
+- 404 Not Found: Requested resource was not found.
+- 500 Internal Server Error: Server encountered an error.
+
+RESULT:
+
+Successfully understood client-server architecture and observed HTTP requests and responses using Browser Developer Tools.

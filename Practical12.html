@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            background: #f2f5f8;
+            margin: 0;
+        }
+
+        /* ID selector */
+        #profile {
+            background: white;
+            width: 65%;
+            margin: 30px auto;
+            padding: 22px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        /* Element selector */
+        h1 {
+            color: #24527d;
+            text-align: center;
+        }
+
+        /* Class selector */
+        .info {
+            background: #e8f1f8;
+            padding: 10px;
+        }
+
+        /* Attribute selector */
+        a[target="_blank"] {
+            color: #a34b27;
+            font-weight: bold;
+        }
+
+        /* Combined selector */
+        #profile .details {
+            margin-top: 15px;
+        }
+
+        /* Specificity demonstration */
+        p {
+            color: green;
+        }
+
+        .highlight {
+            color: blue;
+        }
+
+        #special {
+            color: red;
+        }
+
+        /* Inheritance */
+        section {
+            color: #24527d;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div id="profile">
+
+        <h1>Student Profile</h1>
+
+        <section class="info">
+            <h2>Personal Information</h2>
+            <p>Name: Harshita</p>
+            <p>Course: B.E. Computer Science</p>
+            <p>College: Chitkara University</p>
+        </section>
+
+        <section class="details">
+            <h2>Technical Interests</h2>
+            <ul>
+                <li>Programming in C</li>
+                <li>Web Development</li>
+                <li>Artificial Intelligence</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>CSS Specificity</h2>
+            <p>This paragraph uses an element selector.</p>
+            <p class="highlight">This paragraph uses a class selector.</p>
+            <p id="special" class="highlight">
+                This paragraph uses an ID selector.
+            </p>
+        </section>
+
+        <section>
+            <h2>Learning Resource</h2>
+            <a href="https://developer.mozilla.org/"
+               target="_blank">Visit MDN Web Docs</a>
+        </section>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <style>
+        body { margin: 0; font-family: Arial; background: #f3f6fa; color: #263445; }
+        header { background: #183b63; color: white; padding: 18px 7%; display: flex; justify-content: space-between; }
+        nav { background: #24527d; padding: 12px 7%; }
+        nav a { color: white; text-decoration: none; margin-right: 25px; }
+        main { max-width: 1050px; margin: 25px auto; padding: 0 18px; }
+        .welcome, .card { background: white; padding: 20px; border-radius: 9px; margin-bottom: 18px; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+        h2, h3 { color: #183b63; }
+        button { background: #176da5; color: white; border: 0; border-radius: 5px; padding: 10px; cursor: pointer; }
+        .secondary { background: #e7eef5; color: #183b63; }
+        label { display: block; margin: 9px 0 5px; }
+        input, select, textarea { width: 100%; padding: 9px; box-sizing: border-box; }
+        .notice { background: #eaf5ee; color: #21633c; padding: 10px; margin-top: 12px; }
+        footer { text-align: center; padding: 14px; }
+        @media(max-width: 650px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2 style="color:white; margin:0;">CampusConnect</h2>
+    <span>Student Portal | 2026</span>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Student Services</a>
+    <a href="#enquiry">Enquiry</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+    <section class="welcome" id="home">
+        <h2>Welcome to Your Student Portal</h2>
+        <p>Access academic services and important college information in one place.</p>
+    </section>
+
+    <div class="grid">
+        <section class="card" id="services">
+            <h3>Quick Services</h3>
+            <p>Choose a service to continue:</p>
+            <button type="button">View Timetable</button>
+            <button class="secondary" type="button">Check Results</button>
+            <button class="secondary" type="button">Fee Details</button>
+            <div class="notice">Notice: Semester registration is now open.</div>
+        </section>
+
+        <section class="card" id="enquiry">
+            <h3>Student Enquiry Form</h3>
+            <form id="enquiryForm">
+                <label>Student Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Enquiry Topic</label>
+                <select required>
+                    <option value="">Select a topic</option>
+                    <option>Academics</option>
+                    <option>Examinations</option>
+                    <option>Fees</option>
+                </select>
+
+                <label>Your Message</label>
+                <textarea rows="2" placeholder="Write your enquiry" required></textarea>
+                <br><br>
+                <button type="submit">Submit Enquiry</button>
+            </form>
+            <div class="notice" id="feedback">
+                Please complete the form to send your enquiry.
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer id="contact">
+    Contact: studenthelp@college.edu | &copy; 2026 CampusConnect
+</footer>
+
+<script>
+    document.getElementById("enquiryForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        document.getElementById("feedback").textContent =
+            "Thank you! Your enquiry has been submitted successfully.";
+        this.reset();
+    });
+</script>
+
+</body>
+</html>

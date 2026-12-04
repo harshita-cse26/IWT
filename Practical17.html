@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Animation Effects</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5f8;
+    margin: 0;
+    padding: 25px;
+    text-align: center;
+}
+h1 { color: #24527d; }
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+.card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+.card:hover {
+    transform: scale(1.08) rotate(2deg);
+    box-shadow: 0 5px 15px #aaa;
+}
+.box {
+    width: 90px;
+    height: 90px;
+    background: #24527d;
+    margin: 20px auto;
+    animation: move 3s infinite alternate;
+}
+@keyframes move {
+    from { transform: translateX(-20px); }
+    to { transform: translateX(20px); }
+}
+button {
+    background: #24527d;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    transition: background 0.3s, transform 0.3s;
+}
+button:hover {
+    background: #a34b27;
+    transform: scale(1.1);
+}
+</style>
+</head>
+<body>
+<h1>CSS Transform and Animation</h1>
+<p>Explore different animation effects using CSS.</p>
+<div class="container">
+    <div class="card">
+        <h2>Transform</h2>
+        <p>Hover over this card to see scaling and rotation.</p>
+    </div>
+    <div class="card">
+        <h2>Transition</h2>
+        <p>Hover over the button to see a smooth effect.</p>
+        <button type="button">Explore</button>
+    </div>
+    <div class="card">
+        <h2>Keyframe Animation</h2>
+        <div class="box"></div>
+        <p>The box moves continuously.</p>
+    </div>
+</div>
+</body>
+</html>

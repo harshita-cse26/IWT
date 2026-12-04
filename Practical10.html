@@ -1,0 +1,123 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible College Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #ffffff;
+            color: #222;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #163d59;
+            color: white;
+            padding: 20px 7%;
+        }
+
+        nav {
+            background: #e5edf3;
+            padding: 14px 7%;
+        }
+
+        nav a {
+            color: #163d59;
+            margin-right: 25px;
+            font-weight: bold;
+        }
+
+        a:focus, button:focus, input:focus, select:focus {
+            outline: 3px solid #e18b20;
+            outline-offset: 3px;
+        }
+
+        main {
+            max-width: 950px;
+            margin: 25px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            border: 1px solid #ccc;
+            padding: 18px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        h2 { color: #163d59; }
+
+        .info {
+            background: #eef5f8;
+            padding: 12px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 11px 20px;
+            background: #163d59;
+            color: white;
+            border: 0;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #163d59;
+            color: white;
+            text-align: center;
+            padding: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Accessible College Website</h1>
+    <p>Information and support for every student</p>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+    <section id="about">
+        <h2>About Our College</h2>
+        <p class="info">
+            Our college provides quality education,
+            learning resources and student support.
+        </p>
+        <img
+            src="https://www.w3schools.com/html/pic_trulli.jpg"
+            alt="A building with traditional architecture"
+            width="220">
+    </section>
+
+    <section id="facilities">
+        <h2>Student Facilities</h2>
+        <ul>
+            <li>Library and digital resources</li>
+            <li>Computer laboratories</li>
+           

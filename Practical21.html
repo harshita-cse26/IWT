@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Fest</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f5f9;
+            color: #333;
+        }
+
+        header {
+            background: #173b65;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 30%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .content {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 85%;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        video {
+            width: 80%;
+            max-width: 500px;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .gallery img {
+                width: 100%;
+            }
+
+            .content {
+                width: 95%;
+            }
+
+            video {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara Annual Fest 2026</h1>
+        <p>Celebrating Talent and Creativity</p>
+    </header>
+
+    <section class="gallery">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600" alt="College concert" width="600"
+            height="400" loading="lazy">
+
+        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600" alt="College students" width="600"
+            height="400" loading="lazy">
+
+        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=600" alt="Live event" width="600"
+            height="400" loading="lazy">
+    </section>
+
+    <section class="content">
+        <h2>About the Event</h2>
+        <p>Join us for music, dance, competitions and exciting activities.</p>
+        <br>
+        <h2>Event Highlights</h2>
+        
+        <p>Live Performances | Cultural Shows | Fun Activities</p>
+        <br>
+        <h2>Event Video</h2>
+
+        <video controls preload="metadata">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+    </section>
+
+    <footer class="content">
+        <p>© 2026 Chitkara College | Annual Fest</p>
+    </footer>
+
+</body>
+
+</html>
