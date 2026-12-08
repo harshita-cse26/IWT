@@ -1,0 +1,16 @@
+EXPERIMENT 2
+
+TITLE:
+Create a Basic HTML5 Webpage for a Personal Profile.
+
+AIM:
+To create a personal profile webpage demonstrating HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+TECHNOLOGIES / CONCEPTS USED:
+
+1. HTML5 document structure (DOCTYPE, html, head, body).
+2. Headings (h1 to h6) and paragraphs (p).
+3. Text formatting using bold, strong, italic, and emphasis tags.
+4. HTML comments.
+5. Hyperlinks using the anchor (a) tag.
+6. Basic HTML elements and tags.
