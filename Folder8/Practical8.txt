@@ -1,0 +1,16 @@
+EXPERIMENT 8
+
+TITLE:
+Prepare an Online College Course Webpage Using Meta Tags, Favicon and Basic SEO Practices.
+
+AIM:
+To create an online college course webpage using suitable meta tags, favicon, page title, semantic HTML elements, headings, and basic SEO practices.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. HTML5 document structure.
+2. Page title using the `<title>` tag.
+3. Meta tags for charset, viewport, description and keywords.
+4. Favicon using the `<link>` element.
+5. Semantic HTML elements such as `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>` and `<footer>`.
+6. HTML headings and navigation links.
+7. Basic Search Engine Optimization (SEO) practices.
