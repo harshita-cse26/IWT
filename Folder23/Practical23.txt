@@ -1,0 +1,17 @@
+EXPERIMENT 23
+
+TITLE:
+Maintain and Update a Deployed Website.
+
+AIM:
+To maintain a deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behaviour across different screen sizes.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. Website maintenance and content updates.
+2. HTML and CSS validation.
+3. Identifying and fixing broken links.
+4. Website accessibility checks.
+5. Responsive design testing.
+6. Browser Developer Tools.
+7. GitHub repository updates.
+8. Verification of the deployed website.
