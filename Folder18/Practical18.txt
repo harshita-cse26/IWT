@@ -1,0 +1,17 @@
+EXPERIMENT 18
+
+TITLE:
+Develop a Webpage Layout Using Bootstrap Grid System and Utility Classes.
+
+AIM:
+To create a structured and responsive webpage layout using the Bootstrap Grid System and utility classes for alignment, spacing and styling.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. Bootstrap framework.
+2. Bootstrap CSS and JavaScript.
+3. Container and container-fluid classes.
+4. Bootstrap Grid System (rows and columns).
+5. Responsive column classes.
+6. Utility classes for margin and padding.
+7. Text alignment and display utilities.
+8. Responsive webpage layout.
