@@ -1,0 +1,18 @@
+EXPERIMENT 9
+
+TITLE:
+Design a College Student Portal Webpage Using HTML5 Elements.
+
+AIM:
+To design a college student portal webpage with navigation links, content sections, buttons and feedback forms, following basic UI/UX principles.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. HTML5 document structure.
+2. Navigation bar and hyperlinks.
+3. Content sections for displaying student information.
+4. Buttons for user interaction.
+5. HTML forms for collecting user feedback.
+6. Labels and input elements.
+7. Basic User Interface (UI) design.
+8. User Experience (UX) principles.
+9. Webpage layout and content organization.
