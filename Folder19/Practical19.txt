@@ -1,0 +1,17 @@
+EXPERIMENT 19
+
+TITLE:
+Build a Student Portal Interface Using Bootstrap Components.
+
+AIM:
+To develop a responsive student portal interface using Bootstrap components such as navigation bars, forms, buttons, cards and grid layouts.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. Bootstrap framework.
+2. Bootstrap Navbar for navigation.
+3. Responsive navigation components.
+4. Bootstrap forms and input controls.
+5. Buttons and button styling.
+6. Bootstrap cards for displaying information.
+7. Grid System for webpage layout.
+8. Responsive design and utility classes.
