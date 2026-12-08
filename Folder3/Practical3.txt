@@ -1,0 +1,18 @@
+EXPERIMENT 3
+
+TITLE:
+Build a Department Webpage Using Semantic HTML5 Elements.
+
+AIM:
+To develop a department webpage using semantic HTML5 elements for better content organization and webpage structure.
+
+TECHNOLOGIES / CONCEPTS USED:
+
+1. HTML5 semantic elements.
+2. <header> for webpage header.
+3. <nav> for navigation links.
+4. <section> for grouping related content.
+5. <article> for independent content.
+6. <aside> for additional information.
+7. <footer> for footer content.
+8. Semantic webpage structure and content organization.
