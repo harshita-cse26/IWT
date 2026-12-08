@@ -1,0 +1,16 @@
+EXPERIMENT 17
+
+TITLE:
+Develop a Website Using CSS Transforms, Transitions and Keyframe Animations.
+
+AIM:
+To enhance a website's visual appearance and interactivity using CSS transforms, transitions and animations applied to images, buttons, cards and other interface elements.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. CSS transforms (translate, rotate, scale and skew).
+2. CSS transitions.
+3. CSS keyframe animations using @keyframes.
+4. Animation properties such as duration and iteration count.
+5. Hover effects on images, buttons and cards.
+6. CSS positioning and visual effects.
+7. Interactive webpage design.
