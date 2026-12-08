@@ -1,0 +1,17 @@
+EXPERIMENT 15
+
+TITLE:
+Create a Responsive Webpage Using Viewport Units, Relative Units, Breakpoints and Media Queries.
+
+AIM:
+To develop a responsive webpage that adapts to different screen sizes such as mobile phones, tablets and desktops using CSS responsive design techniques.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. CSS viewport units (vw, vh).
+2. Relative units (%, em, rem).
+3. CSS media queries.
+4. Breakpoints for different screen sizes.
+5. Responsive layouts.
+6. Mobile-first design principles.
+7. Flexible sizing and spacing.
+8. Responsive webpage testing.
