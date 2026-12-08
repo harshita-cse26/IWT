@@ -1,0 +1,16 @@
+EXPERIMENT 16
+
+TITLE:
+Develop a Webpage Using CSS Pseudo-Classes and Pseudo-Elements.
+
+AIM:
+To design a webpage using CSS pseudo-classes and pseudo-elements to apply special styles to elements and insert decorative content without modifying the HTML structure.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. CSS pseudo-classes.
+2. CSS pseudo-elements.
+3. :hover, :focus and other interactive states.
+4. ::before and ::after.
+5. Content property for inserting generated content.
+6. Styling links, buttons and other elements.
+7. CSS selectors and visual effects.
