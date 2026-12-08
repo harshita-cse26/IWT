@@ -1,0 +1,20 @@
+EXPERIMENT 7
+
+TITLE:
+Enhance the Student Registration Form Using HTML5 Validation.
+
+AIM:
+To enhance the student registration form by implementing HTML5 validation attributes to ensure correct and complete user input.
+
+TECHNOLOGIES / CONCEPTS USED:
+
+1. HTML5 form validation.
+2. required attribute for mandatory fields.
+3. pattern attribute for input format validation.
+4. minlength and maxlength for character limits.
+5. min and max for restricting numerical and date values.
+6. type="email" for email validation.
+7. type="number" for numerical input.
+8. placeholder and title attributes for input guidance.
+9. Submit and Reset buttons.
+10. Built-in browser validation messages.
