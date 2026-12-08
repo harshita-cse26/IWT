@@ -1,0 +1,17 @@
+EXPERIMENT 13
+
+TITLE:
+Design a Product/Service Card Layout Using CSS Box Model Properties.
+
+AIM:
+To design a product or service card layout using CSS properties such as margins, padding, borders, backgrounds, width, height and box-sizing.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. CSS Box Model.
+2. Margins for outer spacing.
+3. Padding for inner spacing.
+4. Borders and border properties.
+5. Background colors and styling.
+6. Width and height properties.
+7. Box-sizing property.
+8. CSS layout and card design.
