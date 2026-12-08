@@ -1,0 +1,17 @@
+EXPERIMENT 12
+
+TITLE:
+Create a Student Profile Webpage Using Different CSS Selectors.
+
+AIM:
+To design a student profile webpage demonstrating different CSS selectors and understanding how specificity and inheritance affect webpage styling.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. CSS element selectors.
+2. CSS class selectors.
+3. CSS ID selectors.
+4. CSS attribute selectors.
+5. Combined CSS selectors.
+6. CSS specificity and selector priority.
+7. CSS inheritance.
+8. Styling HTML elements using CSS properties.
