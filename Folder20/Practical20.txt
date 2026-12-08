@@ -1,0 +1,17 @@
+EXPERIMENT 20
+
+TITLE:
+Identify and Fix HTML and CSS Errors Using Browser Developer Tools.
+
+AIM:
+To identify and correct HTML and CSS errors in a college website using Browser Developer Tools and validate the corrected webpage.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. HTML5 and CSS3.
+2. Browser Developer Tools.
+3. Inspect Element functionality.
+4. Console and Elements panels.
+5. Identifying HTML and CSS errors.
+6. Debugging layout and alignment issues.
+7. Inspecting and fixing broken links.
+8. HTML and CSS validation.
