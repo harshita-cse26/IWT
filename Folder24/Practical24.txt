@@ -1,0 +1,18 @@
+EXPERIMENT 24
+
+TITLE:
+Develop and Deploy a Complete Responsive Website as a Mini Project.
+
+AIM:
+To develop and deploy a complete responsive website by integrating HTML5, CSS3 and Bootstrap, followed by testing, optimization and deployment.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. HTML5 for webpage structure.
+2. CSS3 for styling and responsive layouts.
+3. Bootstrap framework and components.
+4. Responsive web design.
+5. Website testing and debugging.
+6. Image and resource optimization.
+7. Git and GitHub for version control.
+8. GitHub Pages for website deployment.
+9. Final website verification.
