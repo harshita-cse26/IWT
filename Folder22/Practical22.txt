@@ -1,0 +1,16 @@
+EXPERIMENT 22
+
+TITLE:
+Deploy a Tested and Optimized Static Website Using GitHub Pages.
+
+AIM:
+To deploy a tested and optimized static website using GitHub Pages by creating and configuring a GitHub repository and uploading the required website files.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. Git and GitHub.
+2. GitHub repository creation.
+3. Uploading website files to GitHub.
+4. Repository configuration.
+5. GitHub Pages.
+6. Static website hosting.
+7. Deployment and website verification.
