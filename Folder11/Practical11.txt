@@ -1,0 +1,18 @@
+EXPERIMENT 11
+
+TITLE:
+Create and Style a Webpage Using Inline, Internal and External CSS.
+
+AIM:
+To create and style a webpage using different methods of applying CSS while demonstrating selectors, colors, units, typography and basic text styling.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. Cascading Style Sheets (CSS).
+2. Inline CSS using the `style` attribute.
+3. Internal CSS using the `<style>` tag.
+4. External CSS using a separate `.css` file.
+5. CSS selectors.
+6. Text and background colors.
+7. CSS units such as px, %, em and rem.
+8. Typography and font properties.
+9. Basic text styling properties.
