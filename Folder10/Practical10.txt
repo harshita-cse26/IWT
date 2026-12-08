@@ -1,0 +1,17 @@
+EXPERIMENT 10
+
+TITLE:
+Improve a College/Student Portal Webpage by Implementing Web Accessibility Features.
+
+AIM:
+To enhance the college/student portal webpage by implementing accessibility features that make it easier to use and navigate for a wider range of users.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. Semantic HTML elements for meaningful webpage structure.
+2. Meaningful labels for form controls.
+3. Alternative text using the `alt` attribute for images.
+4. Accessible form controls.
+5. Keyboard-friendly navigation.
+6. Proper heading hierarchy.
+7. Accessibility attributes and best practices.
+8. User-friendly and inclusive webpage design.
