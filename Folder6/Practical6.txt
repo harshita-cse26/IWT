@@ -1,0 +1,19 @@
+EXPERIMENT 6
+
+TITLE:
+Create an HTML5 Student Registration Form.
+
+AIM:
+To create an online student registration form using different HTML5 form elements to collect student information.
+
+TECHNOLOGIES / CONCEPTS USED:
+
+1. HTML5 Forms using the <form> tag.
+2. Text fields using <input type="text">.
+3. Password fields using <input type="password">.
+4. Radio buttons for single-choice selection.
+5. Checkboxes for multiple-choice selection.
+6. Dropdown lists using <select> and <option>.
+7. Text areas using <textarea>.
+8. Buttons using submit and reset.
+9. Form labels and input elements.
