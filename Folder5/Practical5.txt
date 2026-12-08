@@ -1,0 +1,18 @@
+EXPERIMENT 5
+
+TITLE:
+Create a College Event Webpage Incorporating Images, Audio and Video.
+
+AIM:
+To develop a college event webpage using HTML5 multimedia elements to display images, audio and video with appropriate attributes.
+
+TECHNOLOGIES / CONCEPTS USED:
+
+1. HTML5 document structure.
+2. Images using the <img> tag.
+3. Image attributes such as src, alt, width and height.
+4. Audio embedding using the <audio> tag.
+5. Video embedding using the <video> tag.
+6. Multimedia attributes such as controls, autoplay, loop and muted.
+7. Source element (<source>) for specifying media files.
+8. HTML5 multimedia integration.
