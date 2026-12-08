@@ -1,0 +1,18 @@
+EXPERIMENT 4
+
+TITLE:
+Develop a Course Information Webpage Using Lists, Tables and Hyperlinks.
+
+AIM:
+To create a course information webpage demonstrating ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+TECHNOLOGIES / CONCEPTS USED:
+
+1. HTML5 document structure.
+2. Ordered lists using <ol>.
+3. Unordered lists using <ul>.
+4. Nested lists for displaying hierarchical information.
+5. Tables using <table>, <tr>, <th>, and <td>.
+6. Hyperlinks using the <a> tag.
+7. Navigation links for moving between webpage sections.
+8. Table rows, columns, and data organization.
