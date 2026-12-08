@@ -1,0 +1,17 @@
+EXPERIMENT 21
+
+TITLE:
+Test and Optimize a Responsive College Event Webpage Across Different Browsers and Screen Sizes.
+
+AIM:
+To test a responsive college event webpage across different browsers and screen sizes, identify compatibility issues and optimize images, CSS and media resources to improve loading performance.
+
+TECHNOLOGIES / CONCEPTS USED:
+1. HTML5 and CSS3.
+2. Responsive webpage testing.
+3. Cross-browser compatibility.
+4. Browser Developer Tools.
+5. Image optimization.
+6. CSS and media resource optimization.
+7. Page loading performance.
+8. Testing on different screen sizes.
